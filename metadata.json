@@ -1,0 +1,7 @@
+{
+  "name": "DreamFrame AI Studio",
+  "description": "An AI-powered story engine and production studio that takes your ideas from concept to a full package of animated assets. Write stories, generate visuals, create voiceovers, and produce animated video shots all in one place.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
